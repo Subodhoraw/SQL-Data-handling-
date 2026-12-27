@@ -1,0 +1,15 @@
+# Local exports and credentials
+*.csv
+*.xlsx
+*.xls
+*.log
+.env
+*.pem
+
+# MySQL Workbench local files
+*.mwb.bak
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
